@@ -52,7 +52,7 @@ export default function Beranda() {
             <p className="pembuka">Menghafal bersama, berjualan bersama, dan insyaAllah berangkat ke Haramain bersama.</p>
             <a className="tombol" href={INSTAGRAM} target="_blank" rel="noopener"><IkonInstagram />Ikuti kami di Instagram</a>
           </div>
-          <div className="bingkai"><img src="/img/angkatan.webp" alt="Foto bersama santri angkatan Saudagar Tahfidz 20" width="820" height="655" /></div>
+          <div className="bingkai"><img src="img/angkatan.webp" alt="Foto bersama santri angkatan Saudagar Tahfidz 20" width="820" height="655" /></div>
         </div>
       </section>
 
@@ -66,7 +66,7 @@ export default function Beranda() {
               <figcaption><b>Saudagar</b><span>Tahfidz 20</span><small>Menghafal Quran, belajar dagang, menjemput Haramain</small></figcaption>
             </figure>
             <span className="kali" aria-hidden="true">×</span>
-            <figure className="logo-evolve"><img src="/img/evolve.png" alt="Logo Evolve Gen" width="392" height="413" /></figure>
+            <figure className="logo-evolve"><img src="img/evolve.png" alt="Logo Evolve Gen" width="392" height="413" /></figure>
           </div>
         </div>
       </section>
@@ -95,8 +95,8 @@ export default function Beranda() {
             <p>Di Resto Sawah dan Domba Lawu, juga di pameran IIEF 2026, Padang Bulan, dan Haji Umroh.</p>
           </div>
           <div className="tumpuk">
-            <div className="bingkai"><img src="/img/jual1.webp" alt="Empat santri berfoto sambil membawa kardus dagangan" width="227" height="320" /></div>
-            <div className="bingkai"><img src="/img/jual3.webp" alt="Santri bersama seorang bapak yang memegang buku" width="326" height="252" /></div>
+            <div className="bingkai"><img src="img/jual1.webp" alt="Empat santri berfoto sambil membawa kardus dagangan" width="227" height="320" /></div>
+            <div className="bingkai"><img src="img/jual3.webp" alt="Santri bersama seorang bapak yang memegang buku" width="326" height="252" /></div>
           </div>
         </div>
       </section>
@@ -115,7 +115,7 @@ export default function Beranda() {
         <div className="isi">
           <h2 className="gerak"><Kata>Alhamdulillah, didukung para tokoh</Kata></h2>
           <ul>
-            {TOKOH.map(([nama, peran, foto]) => <li key={nama}><span className="foto"><img src={`/tokoh/${foto}.webp`} alt="" width="480" height="600" /></span><b>{nama}</b><span>{peran}</span></li>)}
+            {TOKOH.map(([nama, peran, foto]) => <li key={nama}><span className="foto"><img src={`tokoh/${foto}.webp`} alt="" width="480" height="600" /></span><b>{nama}</b><span>{peran}</span></li>)}
           </ul>
           <p className="kredit">
             Foto Taj Yasin Maimoen, Abdul Somad, dan Salim A. Fillah: domain publik, dari instansi pemerintah, via Wikimedia Commons.
@@ -135,7 +135,7 @@ export default function Beranda() {
               <div><dt>laba pendapatan</dt><dd>Rp4.030.000</dd></div>
             </dl>
           </div>
-          <div className="bingkai"><img src="/img/webinar.webp" alt="Slide hasil Webinar Qur’anic Parenting: 92 peserta, laba Rp4.030.000, dibagi Rp1.142.500 untuk tim Saudagar Tahfizh 20 dan Rp2.467.500 untuk tim Imshus Putri" width="1600" height="900" /></div>
+          <div className="bingkai"><img src="img/webinar.webp" alt="Slide hasil Webinar Qur’anic Parenting: 92 peserta, laba Rp4.030.000, dibagi Rp1.142.500 untuk tim Saudagar Tahfizh 20 dan Rp2.467.500 untuk tim Imshus Putri" width="1600" height="900" /></div>
         </div>
       </section>
 
@@ -148,7 +148,7 @@ export default function Beranda() {
               {PAKET.map(([nama, isi, harga]) => <li key={nama}><span><strong>{nama}</strong><span>{isi}</span></span><b>{harga}</b></li>)}
             </ul>
           </div>
-          <img src="/img/mushaf.webp" alt="Mushaf hafalan Al-Hifz dengan logo Saudagar Tahfidz 20 di sampulnya" width="807" height="1080" />
+          <img src="img/mushaf.webp" alt="Mushaf hafalan Al-Hifz dengan logo Saudagar Tahfidz 20 di sampulnya" width="807" height="1080" />
         </div>
       </section>
 
@@ -166,8 +166,8 @@ export default function Beranda() {
           <h2 className="gerak"><Kata>Webinar Birrul Walidain</Kata></h2>
           <p className="pembuka">Saat ayah-ibu mulai lupa: berbakti sebelum pintu surga itu tertutup. Terbuka untuk umum, dengan target 500–1.000 peserta.</p>
           <ul className="narasumber">
-            <li><img src="/img/nara1.webp" alt="" width="447" height="447" /><p><b>Dr. dr. Probosuseno, Sp.PD, K-Ger., FINASIM, S.E., M.M.</b>Dokter konsultan geriatri, kesehatan haji, paliatif, dan home care</p></li>
-            <li><img src="/img/nara2.webp" alt="" width="481" height="481" /><p><b>KH. Syihabuddin Abdul Mu’iz, Al-Hafizh</b>Pengasuh MTQ Isy Karima, Ketua Umum YSPII</p></li>
+            <li><img src="img/nara1.webp" alt="" width="447" height="447" /><p><b>Dr. dr. Probosuseno, Sp.PD, K-Ger., FINASIM, S.E., M.M.</b>Dokter konsultan geriatri, kesehatan haji, paliatif, dan home care</p></li>
+            <li><img src="img/nara2.webp" alt="" width="481" height="481" /><p><b>KH. Syihabuddin Abdul Mu’iz, Al-Hafizh</b>Pengasuh MTQ Isy Karima, Ketua Umum YSPII</p></li>
           </ul>
           <div className="rencana">
             <div>
@@ -224,15 +224,15 @@ export default function Beranda() {
         <div className="isi">
           <a href={INSTAGRAM} target="_blank" rel="noopener" aria-label="Ikuti @saudagar.tahfizh20 di Instagram">
             <div className="ig-teks">
-              <img src="/img/logo.png" alt="" width="240" height="240" />
+              <img src="img/logo.png" alt="" width="240" height="240" />
               <p>Ikuti perjalanan kami ke Haramain</p>
               <h2>@saudagar<wbr />.tahfizh20</h2>
               <span className="tombol"><IkonInstagram />Buka Instagram</span>
             </div>
             <div className="ig-foto">
-              <img src="/img/jual1.webp" alt="" />
-              <img src="/img/jual3.webp" alt="" />
-              <img src="/img/angkatan.webp" alt="" />
+              <img src="img/jual1.webp" alt="" />
+              <img src="img/jual3.webp" alt="" />
+              <img src="img/angkatan.webp" alt="" />
             </div>
           </a>
         </div>

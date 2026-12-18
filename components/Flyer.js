@@ -23,13 +23,13 @@ export default function Flyer() {
       <div className="flyer">
         {FLYER.map((f) => (
           <button key={f.id} type="button" className="kartu" onClick={() => buka(f)}>
-            <span className="kartu-gambar"><img src={`/flyer/${f.id}-kecil.webp`} alt="" width="1800" height="1013" /></span>
+            <span className="kartu-gambar"><img src={`flyer/${f.id}-kecil.webp`} alt="" width="1800" height="1013" /></span>
             <span className="kartu-judul">{f.judul}</span>
           </button>
         ))}
       </div>
       <dialog ref={lihat} className="lihat" aria-label={pilih?.judul} onClick={(e) => e.target === e.currentTarget && lihat.current.close()}>
-        {pilih && <img src={`/flyer/${pilih.id}.webp`} alt={`Flyer ${pilih.judul}`} width="1800" height="1013" />}
+        {pilih && <img src={`flyer/${pilih.id}.webp`} alt={`Flyer ${pilih.judul}`} width="1800" height="1013" />}
         <button type="button" onClick={() => lihat.current.close()}>Tutup</button>
       </dialog>
     </>
